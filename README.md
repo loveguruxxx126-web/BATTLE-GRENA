@@ -1,33 +1,25 @@
-# BATTLE GRENA — Tournament Arena
+# BATTLE GRENA
 
-Responsive dark-and-red starter UI for the BATTLE GRENA Free Fire tournament platform.
-
-## Current scope
-- Player tournament discovery screen
-- Tournament cards with mode, entry fee, prize pool, schedule and slots
-- Local demo registration interaction
-- Player navigation for registrations, payments and profile placeholders
-- Admin demo dashboard and navigation
-- Local draft tournament creation
+React + Vite starter for the BATTLE GRENA Free Fire tournament website.
 
 ## Run locally
-```bash
-npm install
-npm run dev
-```
+1. Install Node.js.
+2. Run `npm install`.
+3. Copy `.env.example` to `.env` and add your Supabase project URL and anon key.
+4. Run `npm run dev`.
 
-## Production build
-```bash
-npm run build
-```
+## Supabase
+- Run `supabase/schema.sql` in the Supabase SQL Editor.
+- Configure Supabase Auth and Row Level Security policies before production use.
+- Never put the Supabase service-role key in frontend code.
 
 ## Important
-This is the first UI prototype. It does not yet include real accounts, database persistence, UPI processing, payment screenshot storage, room credentials, or secure admin authorization. Demo data resets when the page is refreshed.
+This ZIP contains the responsive website starter and a Supabase-ready registration insert.
+The player/admin screens include preview areas; secure authentication, payment screenshot storage,
+admin approval workflows, match publishing, results, and complete database-backed management
+still require Supabase setup and implementation. The sample UI is not a fully production-ready
+payment or tournament backend. Do not use the demo admin preview as real authentication.
 
-## Next phases
-1. Supabase database, Row Level Security and authentication
-2. Player profile and Free Fire ID
-3. Tournament registration and team members
-4. Manual UPI payment submission and admin verification
-5. Match rooms, results and announcements
-6. Secure admin roles, testing and deployment
+## Deployment
+Import this project into GitHub and connect the repository to Vercel. Add the two Vite
+environment variables from `.env.example` in Vercel Project Settings before using Supabase.
